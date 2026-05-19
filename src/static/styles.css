@@ -16,6 +16,7 @@ body {
 }
 
 header {
+  position: relative;
   text-align: center;
   padding: 20px 0;
   margin-bottom: 30px;
@@ -23,6 +24,38 @@ header {
   color: white;
   border-radius: 10px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.auth-controls {
+  position: absolute;
+  right: 18px;
+  top: 16px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+#auth-status {
+  font-size: 0.85rem;
+  color: #e3f2fd;
+}
+
+#auth-button,
+#logout-button,
+.secondary-btn {
+  border: 1px solid #cfe3f7;
+  background: #ffffff;
+  color: #003d7a;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+#auth-button:hover,
+#logout-button:hover,
+.secondary-btn:hover {
+  background: #e3f2fd;
 }
 
 .header-content {
@@ -192,6 +225,17 @@ section h3 {
   font-size: 16px;
 }
 
+#register-form.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+#register-helper {
+  margin-bottom: 12px;
+  border-radius: 6px;
+  padding: 10px;
+}
+
 button[type="submit"] {
   background: linear-gradient(135deg, #003d7a, #0066cc);
   color: white;
@@ -238,6 +282,35 @@ button[type="submit"]:hover {
 
 .hidden {
   display: none;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  width: min(420px, 92vw);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h3 {
+  margin-bottom: 12px;
+  color: #003d7a;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
 }
 
 footer {
@@ -287,6 +360,13 @@ footer {
 
 /* Responsive design improvements */
 @media (max-width: 768px) {
+  .auth-controls {
+    position: static;
+    justify-content: center;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+
   .header-content {
     flex-direction: column;
     gap: 10px;
