@@ -36,9 +36,26 @@ A FastAPI application that enables Slalom consultants to register their capabili
 
 | Method | Endpoint                                                          | Description                                                         |
 | ------ | ----------------------------------------------------------------- | ------------------------------------------------------------------- |
+| POST   | `/auth/login`                                                     | Authenticate user and return a session token                         |
+| POST   | `/auth/logout`                                                    | End the current session                                              |
+| GET    | `/auth/me`                                                        | Get current authenticated user from `X-Session-Token`              |
 | GET    | `/capabilities`                                                   | Get all capabilities with details and current consultant assignments |
 | POST   | `/capabilities/{capability_name}/register?email=consultant@slalom.com` | Register consultant for a capability                     |
 | DELETE | `/capabilities/{capability_name}/unregister?email=consultant@slalom.com` | Unregister consultant from a capability              |
+
+## Demo Authentication Accounts
+
+The exercise now includes a local `practice_leads.json` file with salted password hashes.
+
+- Practice lead (Technology)
+   - Username: `lead-tech`
+   - Password: `LeadTech!2026`
+- Practice lead (Strategy/Operations)
+   - Username: `lead-strategy`
+   - Password: `LeadStrategy!2026`
+- Consultant
+   - Username: `alice`
+   - Password: `Consultant!2026`
 
 ## Data Model
 

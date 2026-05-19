@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "username": "lead-tech",
+      "role": "practice_lead",
+      "email": "lead.tech@slalom.com",
+      "practice_areas": ["Technology"],
+      "salt": "slalom-tech-salt",
+      "password_hash": "9dfe26908e55416a2001f0b095a43923855ab88e0a51574db15e17ba6f4d52c2"
+    },
+    {
+      "username": "lead-strategy",
+      "role": "practice_lead",
+      "email": "lead.strategy@slalom.com",
+      "practice_areas": ["Strategy", "Operations"],
+      "salt": "slalom-strategy-salt",
+      "password_hash": "df848444218dbb695a265ca97cfc5dcb2fce71ee052588d25bcc2ff588a5843e"
+    },
+    {
+      "username": "alice",
+      "role": "consultant",
+      "email": "alice.smith@slalom.com",
+      "practice_areas": ["Technology"],
+      "salt": "slalom-consultant-salt",
+      "password_hash": "c785299c38f28682db891dcb18ac4c93638ca83f253436e2b58cc16c82b78e40"
+    }
+  ]
+}
